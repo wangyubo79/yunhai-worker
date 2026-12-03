@@ -1,0 +1,19 @@
+{
+  "name": "yunhai-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "wrangler dev --local --ip 127.0.0.1 --port 8787",
+    "test": "node --test test/worker.test.mjs",
+    "test:policy": "node --test test/policy.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.26.0",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "wrangler": "4.75.0"
+  }
+}
